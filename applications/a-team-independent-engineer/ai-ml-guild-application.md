@@ -6,9 +6,7 @@ Placeholders in [BRACKETS] need a real number or detail from Jack before submitt
 
 ## 1. Professional bio (3-5 sentences, for the directory)
 
-Jack Sturtevant is a full-stack and AI platform engineer and two-time founder/CTO with seven years of building for early-stage teams. Most recently, as lead engineer at Coordinator, he fine-tuned LLMs on H100s and served them quantized on vLLM, built a vision-language pipeline that reads football formations at the snap, and shipped production voice messaging. Before that he founded Ralli, a real-time social sports betting platform, and Lancer, a Solana freelance marketplace that won $30K at Grizzlython. He started out at AWS and Applied Intuition, and works best embedded in a small team: scoping with founders, picking the simplest thing that works, and shipping it.
-
-*(First-person version, if the directory prefers it: swap "Jack Sturtevant is" for "I'm" and "he" for "I".)*
+I'm a full-stack and AI platform engineer and two-time founder/CTO with seven years of building for early-stage teams. Most recently, as lead engineer at Coordinator, I fine-tuned LLMs on H100s and served them quantized on vLLM, built a vision-language pipeline that reads football formations at the snap, and shipped production voice messaging. Before that I founded Ralli, a real-time social sports betting platform, and Lancer, a Solana freelance marketplace that won $30K at Grizzlython. I started out at AWS and Applied Intuition, and I work best embedded in a small team: scoping with founders, picking the simplest thing that works, and shipping it.
 
 ---
 
@@ -62,4 +60,4 @@ Talk, don't read: use these as bullet prompts. Screen-share the COORDINATOR demo
 ## Before submitting
 
 - Fill the [ADD] placeholders in the brag (a number makes it much stronger), or drop the bracketed sentence.
-- Check whether the form has character limits; the bio is ~600 characters, answers 2 and 3 are ~900-1,100 each.
+- The form has no character limits.
