@@ -1,0 +1,40 @@
+Ultima Genomics — Sr. Software Integration Engineer
+Greenhouse form checked live 2026-12-07 (boards API). Cover letter: optional (skipped). Sponsorship, "where did you hear", and location (City & State) questions: Jack answers those himself.
+Location: "full-time remote position with a preferred location in SF Bay Area"; pay $120K-$160K "if performed in the US".
+
+---
+
+Q: What hands-on experience do you have building AI agents or LLM-powered applications? Briefly describe what you built and the tools or frameworks you used. (required)
+
+At Coordinator (2026), an AI sports-coaching product, I was the contract lead engineer and built most of the agent stack:
+- A Python agent runtime with tiers for different request shapes, multi-step orchestration, tool use, recovery paths, and memory with group-scoped pruning (plus memory for a voice agent).
+- Agent tools in Go with exact contracts: write/edit tools that let the model change apps in a user's workspace, and read-only tools for data across their installed apps.
+- A data gateway that gives third-party apps and agents scoped, revocable tokens with rate limits and an audit log.
+- Multi-sport fine-tuned LLMs on H100s, quantized and served with vLLM, alongside API-hosted models, with a pipeline that turns reviewed production turns into training data.
+
+I measured rather than guessed: when the quick-edit path felt slow, I timed a single-shot call against the agent loop on real requests. Single-shot was 4-6x faster for many of them, so I shipped it as its own tier and kept the loop for requests that need tools. I work agentic-first day to day with Claude Code and Cursor.
+
+(Jack: if you used a named agent framework or SDK at Coordinator, add it here; otherwise this reads as built directly on LLM APIs and vLLM.)
+
+---
+
+Q: What hands-on experience do you have building structured technical knowledge bases for people or AI agents? Briefly describe what you built and the tools or frameworks you used. How did you keep it accurate and up to date? (required)
+
+Honest answer: I haven't built a company-wide documentation knowledge base. The closest work I have done is making structured information that agents and apps depend on, and keeping it correct:
+- Agent memory at Coordinator: memory scoped by group, with pruning, so what the agent recalled stayed relevant and didn't leak across groups.
+- Tool contracts: I wrote the Go agent tools with exact, documented contracts so the model called them correctly; when a contract changed, the tool and its description changed together.
+- A template registry: the app store I built had a registry that was the single source of truth for app templates, with 3-way merges so installed apps picked up template updates without losing users' changes.
+
+[Optional, Jack's call: I also run my own job search as a two-agent system. A sourcing agent and a coding agent share a git repo with a spreadsheet as the single source of truth and a written protocol saying which agent may write which fields, with deduplication on URL. It is a small, real example of a knowledge base that agents both read and maintain.]
+
+Building an agent-queryable knowledge base over Ultima's software estate is the part of this role I'd be growing into.
+
+---
+
+Q: Describe a time you turned an unclear or manual process into a reliable automated solution. How did you clarify the requirements and collaborate with others? (required)
+
+At Applied Intuition, customer support ran through Zendesk by hand, and the average response to a customer took more than a day. I built a custom, automated Zendesk solution, and average response time dropped to under an hour.
+
+(Jack: fill in the specifics I don't have: what was manual before (triage, routing, first responses?), who you worked with (support, customer-facing engineers, account owners), how you pinned down what "good" looked like before building, and how you rolled it out. Keep it to one story.)
+
+A second, shorter example if you want one: at Coordinator I built self-hosted CI/CD for the end-to-end suite, splitting serial and parallel jobs so it ran on every release merge at lower cost per run, which made the suite the gate for each release. (Jack: add what the process was before, if you use this one.)

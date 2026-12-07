@@ -1,0 +1,108 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% IMPORTANT: THIS TEMPLATE NEEDS TO BE COMPILED WITH XeLaTeX
+% Freenome — Senior Software Engineer, Site Reliability (Remote US)
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\documentclass[print]{jack-resume}
+\usepackage{progressbar}
+\begin{document}
+\pagecolor{darkmodeBackground}
+
+\namesection{Jack}{Sturtevant}{
+    \href{mailto:jack@sturt.io}{jack@sturt.io \ExternalLink} | \href{https://www.sturt.io}{sturt.io \ExternalLink}  | 508-951-0133
+}
+
+\begin{minipage}[t][1cm][t]{.03\textwidth}
+    \hfill
+\end{minipage}
+
+\section{Summary}
+Engineer and two-time founder/CTO with seven years of building and running my own production systems in the cloud: self-hosted CI/CD gating every release, GPU services in Docker on Linux, Datadog tracing, and automation in Python and Go. Kubernetes is light for me: I have deployed to it with ArgoCD but have not owned a production cluster, and I have not written Terraform in depth or held an SRE title.
+\sectionsep
+
+\section{Skills and Profiles}
+\runsubsection{Skills}:
+Python \hfill | \hfill
+Go \hfill | \hfill
+Datadog / Tracing \hfill | \hfill
+Self-hosted CI/CD \hfill | \hfill
+Docker \hfill | \hfill
+Linux \hfill | \hfill
+AWS / GCP \\
+\hspace{1.0cm} Kubernetes (light, ArgoCD) \hfill | \hfill
+Root-cause Debugging \hfill | \hfill
+Automation \hfill | \hfill
+Postgres / SQL \hfill | \hfill
+GPU Services \hfill | \hfill
+Git \\
+
+\raggedright{
+    \runsubsection{Profiles}:
+    \custombold{LinkedIn}  \href{https://www.linkedin.com/in/jack-sturtevant/}{\custombold{jack-sturtevant} \ExternalLink} |
+    \custombold{Github} \href{https://github.com/jacksturt}{\custombold{jacksturt} \ExternalLink}}
+
+\section{Experience}
+
+\runsubsection{Coordinator, LLC}
+\location{Remote}
+\descriptit{Lead Engineer (Contractor)}
+\location{March 2026 – September 2026}
+\begin{tightemize}
+    \item Built self-hosted CI/CD that runs the end-to-end suite on every release merge: serial/parallel job split, cheaper per run
+    \item Ran self-hosted GPU services in Docker on Linux; moved speech services to ARM64 GPUs, benchmarked engines on latency and compatibility, and swapped engines on the data
+    \item Go data gateway for third-party apps: scoped, revocable, device-bound tokens, refresh-reuse rejection, rate limits, audit log; 28 tests
+    \item Timed single-shot vs. agent-loop paths on real requests; single-shot was 4-6x faster, so I added it as a fourth tier
+    \item Multi-sport LLM fine-tuning on H100s with quantized vLLM serving and a retraining loop on reviewed production data
+\end{tightemize}
+\sectionsep
+
+\runsubsection{Ralli}
+\location{Remote}
+\descriptit{Founder / CTO}
+\location{January 2025 – October 2025}
+\begin{tightemize}
+    \item Built NestJS/Postgres services with live WebSocket updates and Datadog tracing behind a Next.js/React front end
+    \item Built and ran the ingestion pipeline loading live betting lines and roster data from ESPN's APIs on a 12-hour schedule
+    \item Led the engineering team; scaled from part-time to full-time (July 2025)
+\end{tightemize}
+\sectionsep
+
+\runsubsection{Independent Engineer}
+\location{Remote}
+\descriptit{Founder / Contract Engineer, early-stage ventures}
+\location{October 2021 – December 2024}
+\begin{tightemize}
+    \item Trustless Engineering (2024): Kubernetes deployments via ArgoCD (not cluster operations), ML infrastructure, Datadog observability
+    \item Lancer (2022 -- 2023): founder/CTO of a freelance platform (Next.js, tRPC, Prisma, escrowed payments); led 7 people
+    \item Banger (2024): interim CTO; built a trading platform end to end in 8 weeks, which led to a \$250K raise
+\end{tightemize}
+\sectionsep
+
+\runsubsection{\href{https://www.appliedintuition.com/}{Applied Intuition \ExternalLink}}
+\location{Mountain View, CA}
+\descriptit{Software Engineer}
+\location{July 2020 – October 2021}
+\begin{tightemize}
+    \item Cut average customer support response time from > 1 day to < 1 hour with a custom, automated Zendesk solution
+    \item Helped close multiple million dollar deals with a client-facing license dashboard showing product usage trends
+    \item Developed (full stack) intranet for managing developers, teams, and customers
+\end{tightemize}
+\sectionsep
+
+\section{Early Experience}
+\vspace{1.4em}
+\begin{tightemize}
+    \item Hydraze (CTO, 2019 -- 2020): IoT sensor network (Raspberry Pi + Arduino) automating facilities data collection, plus a platform to view device and usage data
+    \item AWS (SDE Intern, 2019): enabled mathematical verification of AWS products through compilation from Dafny to Java
+    \item Robotics research (UMD): C++ / CUDA for computer vision and ML
+\end{tightemize}
+\sectionsep
+
+\section{Education}
+\subsection{A. James Clark School of Engineering, University Of Maryland \hfill GPA: 3.93}
+\descriptit{Bachelor of Science in Computer Engineering, University Honors, Cum Laude}
+
+\begin{minipage}[t]{0.04\textwidth}
+    \hfill
+\end{minipage}
+\end{document}

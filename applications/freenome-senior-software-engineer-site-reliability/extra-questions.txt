@@ -1,0 +1,32 @@
+Freenome — Senior Software Engineer, Site Reliability
+Greenhouse form checked live 2026-12-07 (boards API). Cover letter: optional (skipped). Work authorization and sponsorship questions: Jack answers those himself.
+Location check: the posting says "Remote" with a US salary range and #LI-Remote, but no sentence on which states are eligible. Confirm Utah is eligible with the recruiter (or ask on the first call) before investing more time.
+
+---
+
+Q: How many years of experience do you have in software engineering, infrastructure, DevOps, or SRE, including operating production workloads in the cloud? (required, one line)
+
+7 years of software engineering, running my own production workloads in the cloud throughout (as founder/CTO and lead engineer). No dedicated SRE title.
+
+---
+
+Q: Which cloud platforms, infrastructure as code tools, Kubernetes environments, and programming languages have you used in production? (required)
+
+Cloud: AWS and GCP, plus self-hosted Linux GPU servers running services in Docker (Coordinator, 2026).
+Languages: Python and Go daily; TypeScript (NestJS/Next.js) for services and front ends.
+Kubernetes: deployments to Kubernetes through ArgoCD at Trustless Engineering (2024), with Datadog observability. I have not owned or operated a production cluster.
+Infrastructure as code: I have not used Terraform or Pulumi in production. My infrastructure automation has been Docker, self-hosted CI/CD pipelines and scripts; Terraform is the first gap I would close.
+Observability: Datadog tracing on production NestJS/Postgres services at Ralli (2025) and at Trustless.
+
+(Jack: list the specific AWS and GCP services you have run in production if you want to be concrete, e.g. EC2, S3, Cloud Run.)
+
+---
+
+Q: Briefly describe a reliability issue or incident you helped resolve. How did you investigate the cause and improve monitoring or response? Have you supported regulated workloads? (required)
+
+(Jack: I don't have a verified production incident from you on record. Please supply one. Good candidates: something that broke at Ralli on live game days (WebSocket updates, the ESPN ingestion job), a failing or flaky release in the Coordinator CI pipeline, or a GPU service that fell over. The draft below uses the ARM64 speech-services move, which is a reliability problem but not an incident; replace it if you have a better one.)
+
+Draft:
+At Coordinator we moved our self-hosted speech services (Whisper speech-to-text and a text-to-speech engine) onto ARM64 NVIDIA GPUs, and the TTS engine we had been running did not carry over cleanly. Rather than patch around it, I benchmarked the candidate engines on the new hardware for latency and compatibility, picked one on the numbers, and got the voice path stable on ARM64. That work fed directly into shipping production voice messaging in the web app. [Jack: add what you monitored afterwards, e.g. latency alerts or Datadog dashboards, and any change to how the team responded.]
+
+Regulated workloads: no. I have not supported FDA, HIPAA or similar regulated environments, and I would be learning compliance-driven change management at Freenome.
