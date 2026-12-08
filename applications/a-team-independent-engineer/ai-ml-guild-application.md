@@ -22,11 +22,17 @@ What excites me about the guild is the people. Most of my AI work has happened o
 
 I'd bring the practical side of shipping AI for small teams on small budgets. I can share concrete playbooks from real projects: setting up a fine-tune-and-serve pipeline on rented GPUs, quantizing for vLLM, building a retraining loop from user feedback, and deciding when a hosted API beats self-hosting (I prototyped a self-hosted Whisper pipeline at Coordinator, then shipped voice on a hosted API because it was the better trade for that team). I'm happy to run a session or write up one of these, review other members' architectures, and pair on scoping AI work for A.Team clients. As a two-time founder, I can also help translate between what a model can do and what a founder needs to hear when scoping and pricing the work.
 
+I also love teaching, and I've done a lot of it. As Head of Special Projects at Turbin3, I taught engineers through project-based courses (Builders 101 and Advanced Solana), gave guest lectures at MIT, USC, and Deree College in Athens, and ran an Elites cohort where I trained the top students in the skills of a founding team. That cohort went on to become Ralli's engineering team. Watching engineers go from learning the basics to shipping production software together is one of the best things I've been part of. I'd love to bring that same energy to the guild: presenting at the monthly sessions, sharing what I've learned shipping AI in production, and helping other members upskill in fine-tuning, inference, and model serving.
+
 ---
 
 ## 4. Brag: one notable win or highlight in AI/ML
 
-**Primary option: fine-tuning pipeline at Coordinator**
+**Current version: the Coordinator app store**
+
+My favorite win is the app store I built at Coordinator, an AI sports-coaching product. It started as a Go data gateway that let third-party apps read a team's data through scoped, revocable tokens, and it grew into a full app store with a template registry and per-app data storage. What made it unique was that users didn't just install apps, they could edit them. Anyone could take an app from the store and reshape it for their own program, and a 3-way merge meant they kept their changes when the original author shipped an update. Users wanted it badly. I literally had people walk up to me at the gym asking when they could get access. It was also the project that pulled everything I do together. On the AI side, the AI wasn't just answering questions in a chat box: it could make real edits to your copy of an app, customizing it for you and your clients. On the product side, I built the front end and the experience that made it something people wanted to use. It was a full product, end to end, and one of the most fun things I've built.
+
+**Previous primary option: fine-tuning pipeline at Coordinator**
 
 At Coordinator I built a multi-sport LLM fine-tuning pipeline on H100s, with quantized serving on vLLM and a feedback loop: when users corrected the model's output, those corrections fed back into the next training run. The result was a model that got better at the client's specific domain with every cycle, served on hardware we controlled, at [ADD: cost or latency compared with the hosted model it replaced, e.g. "a fraction of the per-call cost"]. [ADD: one quality number if you have it, e.g. accuracy before vs. after, or how many retraining cycles ran.]
 
