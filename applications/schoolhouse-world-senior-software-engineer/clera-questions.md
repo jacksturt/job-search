@@ -18,7 +18,7 @@ I haven't run a commercial headless CMS like Contentful or Sanity in production,
 
 ## Q: How do you use AI tools in your daily engineering workflow?
 
-AI coding agents are my main way of building software, mostly Claude Code and Cursor. I use them across the whole workflow: exploring an unfamiliar codebase, breaking a feature into tasks, drafting a plan, writing code, debugging, generating tests, updating docs and reviewing changes.
+AI coding agents are my main way of building software, mostly Claude Code, working in VS Code. I use them across the whole workflow: exploring an unfamiliar codebase, breaking a feature into tasks, drafting a plan, writing code, debugging, generating tests, updating docs and reviewing changes.
 
 I own the product and engineering decisions. I define the problem, constraints, architecture and acceptance criteria, then give the agent enough context to do good work. I break big changes into small pieces so I can check each one before moving on. I don't accept generated code blindly. I review the diff, check edge cases and security, run tests, type checks and linting, and try the feature myself when it matters. CI is the gate before anything ships. I'm especially careful with auth, migrations, secrets, payments and production infrastructure.
 
